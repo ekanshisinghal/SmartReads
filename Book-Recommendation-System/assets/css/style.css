@@ -1,0 +1,26 @@
+/* Custom CSS */
+.header {
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.book-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.stSelectbox > div > div {
+    background-color: white !important;
+}
